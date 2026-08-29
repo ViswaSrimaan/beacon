@@ -216,3 +216,24 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Viveka project
+notes/
+viveka.db
+viveka.db-journal
+viveka.db-wal
+viveka.db-shm
+.env
+
+# Generated pipeline output (regenerate any week with `viveka run`) — keep the folder,
+# not its contents, so the repo doesn't accumulate stale test/dev digest runs.
+digests/*
+!digests/.gitkeep
+feed.xml
+
+# Local, machine-specific Claude Code settings — not shared project config.
+.claude/settings.local.json
+
+# Design/reference material used to guide implementation, not part of the shipped project.
+Main-html/
+Technical_Newsletter_Authoring/
